@@ -1,0 +1,21 @@
+TODO: quando banco de dados for implementado criar estrutura prisma/database para versionamento e organização do banco de dados
+
+exemplo: 
+├── prisma/
+│   ├── schema/                  # Definição do banco dividida por domínio
+│   │   ├── schema.prisma        # Configuração do banco (PostgreSQL) e generator
+│   │   ├── auth.prisma          # Usuários, sessões e níveis de permissão
+│   │   ├── courses.prisma       # Cursos, módulos, aulas e progresso do aluno
+│   │   ├── reports.prisma       # Relatórios semanais, ativos e categorias
+│   │   └── billing.prisma       # Planos, assinaturas e histórico de pagamentos
+│   ├── migrations/              # Histórico automático de alterações no banco
+│   └── seed.ts                  # Dados iniciais (planos, usuário admin, exemplos)
+│
+└── src/
+    ├── lib/
+    │   └── prisma.ts            # Instância única (singleton) do Prisma Client
+    └── modules/
+        ├── auth/                # Usa prisma.user
+        ├── courses/             # Usa prisma.course, prisma.lesson, prisma.enrollment
+        ├── reports/             # Usa prisma.weeklyReport
+        └── billing/             # Usa prisma.plan, prisma.subscription

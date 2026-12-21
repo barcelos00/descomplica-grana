@@ -1,0 +1,9 @@
+# Dependências
+node_modules
+
+# Gerados pelo build
+dist
+*.tsbuildinfo
+
+.env
+.env.*

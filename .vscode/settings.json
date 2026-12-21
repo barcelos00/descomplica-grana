@@ -1,0 +1,13 @@
+{
+  "files.exclude": {
+    "dist": true,
+    "**/*.tsbuildinfo": true
+  },
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "package.json": "package-lock.json, nest-cli.json, .prettierrc, .oxlintrc.json",
+    "tsconfig.json": "tsconfig.build.json",
+    "vitest.config.ts": "vitest.config.e2e.ts",
+    ".gitignore": ".gitattributes, .env*"
+  }
+}
