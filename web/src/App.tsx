@@ -1,6 +1,8 @@
 import { useState, type FormEvent } from 'react';
 import { founders, investments, profiles } from './data';
 
+const PROFILE_FORM_URL = 'https://forms.gle/WXDDjsmVxBEagRrv9';
+
 function Arrow({ direction = 'right' }: { direction?: 'left' | 'right' }) {
   return (
     <svg
@@ -304,10 +306,14 @@ function App() {
             </div>
             <div className="profile-action">
               <p>Quer entender qual desses perfis mais combina com você?</p>
-              <a className="button button-primary" href="#formulario">
+              <a
+                className="button button-primary"
+                href={PROFILE_FORM_URL}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
                 Descobrir meu perfil <Arrow />
               </a>
-              <span className="coming-soon">Formulário de perfil em breve</span>
             </div>
           </div>
         </section>

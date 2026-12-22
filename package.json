@@ -8,22 +8,15 @@
   "type": "module",
   "scripts": {
     "build": "nest build",
-<<<<<<< HEAD
     "build:frontend": "vite build --config web/vite.config.ts",
     "deploy": "nest deploy",
     "dev:frontend": "vite --config web/vite.config.ts --host 0.0.0.0",
-=======
-    "deploy": "nest deploy",
->>>>>>> eeea6da242998fe4ecfa913578a25791d9a09432
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
     "start": "nest start",
     "start:dev": "nest start --watch",
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/main",
-<<<<<<< HEAD
     "typecheck:frontend": "tsc -p web/tsconfig.json",
-=======
->>>>>>> eeea6da242998fe4ecfa913578a25791d9a09432
     "lint": "oxlint --type-aware src/ test/",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -38,7 +31,6 @@
     "@nestjs/observe": "^0.3.0",
     "@nestjs/platform-express": "^12.0.1",
     "@supabase/supabase-js": "^2.120.1",
-<<<<<<< HEAD
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "reflect-metadata": "^0.2.2",
@@ -52,14 +44,6 @@
     "@vitejs/plugin-react": "^5.0.0",
     "@nestjs/cli": "^12.0.0",
     "@nestjs/mau": "^0.0.6",
-=======
-    "reflect-metadata": "^0.2.2",
-    "rxjs": "^7.8.1"
-  },
-  "devDependencies": {
-    "@nestjs/cli": "^12.0.0",
-    "@nestjs/mau": "^0.2.6",
->>>>>>> eeea6da242998fe4ecfa913578a25791d9a09432
     "@nestjs/schematics": "^12.0.0",
     "@nestjs/testing": "^12.0.1",
     "@types/express": "^5.0.0",
